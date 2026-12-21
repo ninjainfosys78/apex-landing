@@ -1,0 +1,17 @@
+---
+import Scan from '@lucide/astro/icons/scan-eye';
+import Volume from '@lucide/astro/icons/volume-2';
+import Sun from '@lucide/astro/icons/sun';
+import Camera from '@lucide/astro/icons/cctv';
+import Phone from '@lucide/astro/icons/smartphone';
+import Music from '@lucide/astro/icons/music';
+import Brain from '@lucide/astro/icons/brain';
+import Bell from '@lucide/astro/icons/bell';
+import History from '@lucide/astro/icons/clock';
+import Signal from '@lucide/astro/icons/signal';
+const map = { scan: Scan, sound: Volume, sun: Sun, camera: Camera, phone: Phone, music: Music, brain: Brain, bell: Bell, history: History, signal: Signal };
+interface Props { name: keyof typeof map; size?: number }
+const { name, size = 28 } = Astro.props;
+const I = map[name];
+---
+<span class="ico"><I size={size} stroke-width={1.8} aria-hidden="true" /></span>

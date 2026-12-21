@@ -1,0 +1,8 @@
+---
+// The product video. `autoplay` also loops it; it always starts muted, with controls.
+interface Props { autoplay?: boolean; slot?: string }
+const { autoplay = false } = Astro.props;
+---
+<figure class="clip-fig">
+  <video class="clip" src="/video/deterrent.mp4" poster="/video/deterrent.jpg" width="1280" height="720" controls muted playsinline autoplay={autoplay} loop={autoplay} preload="metadata" aria-label="Video: monkeys approach a maize field and the apeX unit detects one"></video>
+</figure>

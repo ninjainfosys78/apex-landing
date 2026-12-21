@@ -1,0 +1,19 @@
+---
+import { Image } from 'astro:assets';
+import device from '../../assets/photos/device.png';
+interface Props { title: string; lead: string; showDevice?: boolean }
+const { title, lead, showDevice = false } = Astro.props;
+// Headline words in the shape the kit's motion.css animates (.display .w > span).
+const words = title.split(' ').map((w, i) => `<span class="w" style="--i:${i}"><span>${w}</span></span>`).join(' ');
+---
+<section class="hero on-stage">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <h1 class="display" set:html={words} />
+      <p class="hero-sub" data-enter style="--d:3">{lead}</p>
+      <slot />
+    </div>
+    {Astro.slots.has('visual') && <div class="proof-scene"><slot name="visual" /></div>}
+    {showDevice && <div class="proof stage"><Image src={device} alt="APEX device: solar panel, warning light, camera and two horn speakers on a pole" widths={[304]} loading="eager" /></div>}
+  </div>
+</section>
