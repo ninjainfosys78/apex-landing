@@ -1,0 +1,22 @@
+/* Greens taken from the APEX website design overview. */
+:root {
+  --canvas: #FFFFFF; --surface: #F3F7F1; --subtle: #E4EFDF; --line: #D5E2D2;
+  --ink: #121A15; --ink-muted: #46524A;
+  --brand: #14522F; --brand-hover: #0F3D25; --on-brand: #FFFFFF; --link: #14522F;
+  --lime: #A8D99A; --on-lime: #121A15; --mark: var(--brand);
+  --stage: #0F3D25; --stage-ink: #FFFFFF; --stage-muted: #CFE0D2; --stage-line: #3F5A49;
+  --error: #B3261E; --warn-bg: #FFF1CC; --warn-ink: #5C3A00;
+
+  --font-sans: 'Inter Variable', 'Inter Fallback', system-ui, sans-serif;
+  --font-display: 'Poppins', 'Inter Variable', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
+  --font-serif: Georgia, serif;
+
+  --radius-control: 8px; --radius-panel: 12px;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px;
+  --space-6: 32px; --space-7: 48px; --space-8: 64px; --space-9: 96px; --space-10: 128px;
+  --max-width: 1200px; --measure: 680px; --gutter: 16px;
+  --ease: cubic-bezier(0.2, 0, 0, 1); --fast: 150ms; --slow: 250ms;
+  color-scheme: light;
+}
+@media (min-width: 768px) { :root { --gutter: 32px; } }

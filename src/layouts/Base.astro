@@ -1,0 +1,6 @@
+---
+// The site's layout: the kit's Base, with its header and footer.
+import KitBase from '@ninjainfosys/site-kit/layouts/Base.astro';
+const props = Astro.props;
+---
+<KitBase {...props}><Fragment slot="head"><link rel="icon" type="image/png" href="/brand/icon.png" /><slot name="head" /></Fragment><slot /></KitBase>
