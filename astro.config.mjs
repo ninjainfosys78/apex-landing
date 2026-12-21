@@ -15,8 +15,8 @@ const blogRoutes = {
 };
 
 export default defineConfig({
-  // Placeholder until the domain is known. Keep in step with src/config/site.ts.
-  site: 'https://example.com',
+  // Keep in step with src/config/site.ts.
+  site: 'https://apexsiren.com',
   output: 'static',
   trailingSlash: 'never',
   build: { format: 'file', assets: 'assets' },

@@ -1,5 +1,5 @@
-// Placeholder domain. Contact details are added once they are confirmed.
-export const SITE_URL = 'https://example.com';
+// Contact details are added once they are confirmed.
+export const SITE_URL = 'https://apexsiren.com';
 export const SITE_NAME = 'APEX';
 
 // The kit footer's legal line. Contact constants (CONTACT_EMAIL, CONTACT_PHONE_*,
