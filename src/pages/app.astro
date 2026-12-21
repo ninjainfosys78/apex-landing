@@ -1,0 +1,25 @@
+---
+import { getImage } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/site/PageHero.astro';
+import CtaBand from '@ninjainfosys/site-kit/components/site/CtaBand.astro';
+import Icon from '../components/site/Icon.astro';
+import AppPreview from '../components/react/AppPreview.tsx';
+import { appFeatures } from '../data/content';
+import camview from '../assets/photos/camview.jpg';
+const cam = await getImage({ src: camview, width: 640 });
+---
+<Base title="Mobile App" description="The APEX mobile app: live camera view, detection alerts and history, siren control, sounds and device status." path="/app">
+  <PageHero title="APEX Mobile App" lead="Stay connected. Stay in control." />
+  <section class="section">
+    <div class="wrap two-col">
+      <AppPreview client:load photo={cam.src} />
+      <div>
+        <h2 class="bar-h">App features</h2>
+        <p>Monitor your field, receive detection notifications and control your device from your phone.</p>
+        <ul class="cards two">{appFeatures.map((f) => <li><Icon name={f.icon} /><h3>{f.title}</h3></li>)}</ul>
+      </div>
+    </div>
+  </section>
+  <CtaBand heading="Want to see the app?" />
+</Base>

@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/site/PageHero.astro';
+import CtaBand from '@ninjainfosys/site-kit/components/site/CtaBand.astro';
+import Icon from '../components/site/Icon.astro';
+import { features } from '../data/content';
+const hardware = [
+  ['Camera', 'Monitors the surrounding area and feeds the AI system.'],
+  ['AI detection', 'A pretrained model that recognises monkeys in the camera feed.'],
+  ['Speaker', 'Plays the sounds that drive monkeys away.'],
+  ['Solar panel', 'Provides electricity to operate the device.'],
+  ['SIM and Wi-Fi', 'Connects the device, and lets you call it to start the siren.'],
+];
+---
+<Base title="Features" description="APEX features: AI monkey detection, automatic sound, solar power, live camera, mobile app and custom sounds." path="/features">
+  <PageHero title="Powerful features in one smart device" lead="Detection, deterrence and remote control, working together." showDevice />
+  <section class="section" data-reveal>
+    <div class="wrap">
+      <ul class="cards three" data-stagger>{features.map((f, i) => <li style={`--i:${i}`}><Icon name={f.icon} /><h2>{f.title}</h2><p>{f.text}</p></li>)}</ul>
+    </div>
+  </section>
+  <section class="section-tight" data-reveal>
+    <div class="wrap">
+      <h2 class="bar-h">Inside the device</h2>
+      <dl class="specs">{hardware.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
+    </div>
+  </section>
+  <CtaBand heading="Smart. Simple. Solar powered." />
+</Base>

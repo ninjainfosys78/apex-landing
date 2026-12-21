@@ -1,0 +1,146 @@
+---
+import { Image, getImage } from 'astro:assets';
+import Faq from '@ninjainfosys/site-kit/components/site/Faq.astro';
+import Clip from '../components/site/Clip.astro';
+import CtaBand from '@ninjainfosys/site-kit/components/site/CtaBand.astro';
+import Arrow from '@lucide/astro/icons/arrow-right';
+import Sun from '@lucide/astro/icons/sun';
+import Call from '@lucide/astro/icons/phone-call';
+import Wifi from '@lucide/astro/icons/wifi';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/site/PageHero.astro';
+import DetectionDemo from '../components/react/DetectionDemo.tsx';
+import { faqs, audiences } from '../data/content';
+import camview from '../assets/photos/camview.jpg';
+import device from '../assets/photos/device.png';
+import AppPreview from '../components/react/AppPreview.tsx';
+import { appFeatures } from '../data/content';
+import fields from '../assets/photos/fields.jpg';
+const cam = await getImage({ src: camview, width: 640 });
+const compare = [
+  { title: 'Without APEX', on: false, points: ['Someone has to stay and watch the field.', 'A monkey may be noticed only after it reaches the crop.', 'You have to be there to make noise.'] },
+  { title: 'With APEX', on: true, points: ['The camera watches the field.', 'Your chosen sound plays when a monkey is detected.', 'You get a notification, and can use the siren by app or phone call.'] },
+];
+const day = [
+  ['You leave the field', 'APEX stays behind with its camera on the area you want watched.'],
+  ['A monkey comes to the edge', 'The camera picks it up and the AI model recognises it.'],
+  ['The sound starts', 'The speakers play your configured sound to scare it away.'],
+  ['Your phone tells you', 'A notification arrives. Open the live view to see the field.'],
+  ['You look back later', 'Detection history shows the earlier records.'],
+];
+const parts = [
+  ['Solar panel', 'Supplies the electricity that runs the device.'],
+  ['Camera', 'Watches the surrounding area.'],
+  ['AI model', 'Recognises monkeys in the camera feed.'],
+  ['Speakers', 'Play the sounds that drive monkeys away.'],
+  ['SIM and Wi-Fi', 'Connect the device, and take your call to start the siren.'],
+];
+const setup = [
+  ['Pick the spot', 'Choose where monkeys usually come in, with a clear view for the camera.'],
+  ['Give it sunlight', 'Keep the solar panel out of shade.'],
+  ['Check the network', 'Make sure a mobile signal or Wi-Fi reaches the spot.'],
+  ['Set your sounds', 'Choose what it plays in the mobile app.'],
+];
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
+const products = [
+  ['APEX device', 'Camera, AI detection, speakers and solar panel in one unit for your field.', '/features'],
+  ['APEX mobile app', 'Live view, detection alerts, history, siren and sounds from your phone.', '/app'],
+  ['Phone call control', 'Call the device’s SIM number to activate the siren.', '/how-it-works'],
+];
+const steps = ['Place APEX in your field', 'It detects and plays a sound', 'You check from your phone'];
+---
+<Base title="Solar AI monkey deterrent for farms" description="APEX is a solar-powered device that detects monkeys with a camera and AI and plays a sound to drive them away." path="/" jsonLd={jsonLd}>
+  <PageHero title="Keep monkeys out of your fields" lead="APEX watches with a camera, recognises monkeys with AI and plays a sound to drive them away. It runs on solar power.">
+    <p class="actions"><a class="btn btn-light" href="/contact">Request a Quote</a> <a class="btn btn-secondary" href="#demo">Try a detection</a></p>
+    <div slot="visual"><Clip autoplay /></div>
+  </PageHero>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Products</h2>
+      <ul class="rows wide" data-stagger>
+        {products.map(([name, text, href], i) => <li style={`--i:${i}`}><a href={href}><b>{name}</b><span>{text}</span><Arrow size={20} aria-hidden="true" /></a></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section surface" data-reveal>
+    <div class="wrap">
+      <h2>When monkeys come</h2>
+      <div class="compare">
+        {compare.map((c) => <div class:list={['side-box', { on: c.on }]}><h3>{c.title}</h3><ul>{c.points.map((p) => <li>{p}</li>)}</ul></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section on-stage" data-reveal>
+    <div class="wrap">
+      <h2>Three steps</h2>
+      <ol class="nums" data-stagger>{steps.map((s, i) => <li style={`--i:${i}`}><span class="num" aria-hidden="true">{`0${i + 1}`}</span><h3>{s}</h3></li>)}</ol>
+    </div>
+  </section>
+
+  <section class="section" data-reveal>
+    <div class="wrap split">
+      <div><h2>A day in the field</h2><p class="muted">An example of how APEX fits into a farmer’s day.</p></div>
+      <ol class="day">{day.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ol>
+    </div>
+  </section>
+
+  <section class="section surface" id="demo">
+    <div class="wrap"><DetectionDemo client:visible photo={cam.src} /></div>
+  </section>
+
+  <section class="section" data-reveal>
+    <div class="wrap inside">
+      <div class="inside-img"><Image src={device} alt="The APEX device" widths={[304]} /></div>
+      <div>
+        <h2>Inside APEX</h2>
+        <dl class="specs">{parts.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section on-stage" data-reveal>
+    <div class="wrap appshow">
+      <div>
+        <h2>Your field, on your phone</h2>
+        <ul class="appfeat">{appFeatures.map((f) => <li>{f.title}</li>)}</ul>
+        <p class="actions"><a class="btn btn-light" href="/app">See the app</a></p>
+      </div>
+      <AppPreview client:visible photo={cam.src} />
+    </div>
+  </section>
+
+  <section class="section" data-reveal>
+    <div class="wrap who">
+      <Image src={fields} alt="Rice fields beside houses in a Nepali valley" widths={[400, 800]} sizes="(min-width: 768px) 360px, 100vw" />
+      <div>
+        <h2>Who it’s for</h2>
+        <ul class="rows">{audiences.map((a) => <li><a href={`/applications#${a.id}`}><b>{a.title}</b><Arrow size={20} aria-hidden="true" /></a></li>)}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface" data-reveal>
+    <div class="wrap">
+      <h2>What keeps it working</h2>
+      <ul class="trust">
+        <li><Sun size={26} aria-hidden="true" /><h3>Solar power</h3><p>A solar panel provides the electricity that operates the device.</p></li>
+        <li><Call size={26} aria-hidden="true" /><h3>A call is enough</h3><p>You can activate the siren by calling the device, without opening the app.</p></li>
+        <li><Wifi size={26} aria-hidden="true" /><h3>SIM or Wi-Fi</h3><p>It connects through a mobile network or Wi-Fi.</p></li>
+      </ul>
+      <p class="small muted caveat">Detection and the online features need an internet connection.</p>
+    </div>
+  </section>
+
+  <section class="section" data-reveal>
+    <div class="wrap">
+      <h2>Setting it up</h2>
+      <ol class="setup">{setup.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ol>
+    </div>
+  </section>
+
+  <Faq items={faqs} />
+  <CtaBand />
+</Base>
