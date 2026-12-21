@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+const by = (v: string) => `https://creativecommons.org/licenses/${v}/`;
+const file = (n: string) => `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(n.replaceAll(' ', '_'))}`;
+const photos = [
+  ['Beautiful Balthali Village', 'Sunil kawan', 'CC BY-SA 4.0', by('by-sa/4.0'), 'Beautiful Balthali Village.jpg'],
+  ['Terraced fields at Landruk, Nepal', 'Josep M. Gracia', 'CC BY-SA 4.0', by('by-sa/4.0'), 'ABC - Terraced fields at Landruk, Nepal, 2016.jpg'],
+  ['Mahadevsthan Mandan, Nepal', 'mohigan', 'CC BY-SA 3.0', by('by-sa/3.0'), 'Mahadevsthan Mandan, Nepal - panoramio.jpg'],
+  ['Shree Antu Hill, Ilam', 'Gaurav Bhandari', 'CC BY-SA 4.0', by('by-sa/4.0'), "Dawn's Palette at Shree Antu Hill, Ilam, Nepal.jpg"],
+  ['Monkey eating, background removed and cropped', 'SCP-2000', 'CC BY-SA 4.0', by('by-sa/4.0'), '2018-11-29 Monkey eat the bread.jpg'],
+  ['Dusky leaf monkey running, background removed, mirrored and tinted', 'Rushenb', 'CC BY-SA 2.0', by('by-sa/2.0'), 'Trachypithecus obscurus, dusky leaf monkey - Kaeng Krachan National Park (15813852333).jpg'],
+];
+---
+<Base title="Photo credits" description="Authors, sources and licences of the photographs from Wikimedia Commons used on the APEX website." path="/credits">
+  <section class="section">
+    <div class="wrap prose">
+      <h1>Photo credits</h1>
+      <p>Photographs from Wikimedia Commons, resized and cropped.</p>
+      <ul>{photos.map(([t, a, l, lu, f]) => <li><a href={file(f)}>{t}</a> by {a}, <a href={lu}>{l}</a></li>)}</ul>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/site/PageHero.astro';
+import CtaBand from '@ninjainfosys/site-kit/components/site/CtaBand.astro';
+import Clip from '../components/site/Clip.astro';
+---
+<Base title="About APEX" description="Why APEX exists: helping farmers and communities protect fields from monkeys with smart technology." path="/about">
+  <PageHero title="About APEX" lead="Innovation for safer fields." />
+  <section class="section">
+    <div class="wrap two-col">
+      <div>
+        <h2 class="bar-h">Our purpose</h2>
+        <p>Monkeys damage crops and create problems for farmers and people living near open spaces. APEX is built to help protect those fields and outdoor areas.</p>
+        <p>It combines a camera, AI, solar power and network connectivity, so you can watch and respond without standing guard all day.</p>
+        <h3 class="sub">Why APEX?</h3>
+        <ul class="checks"><li>Detects monkeys automatically</li><li>Runs on solar power</li><li>Can be operated by app or phone call</li></ul>
+      </div>
+      <Clip />
+    </div>
+  </section>
+  <CtaBand />
+</Base>

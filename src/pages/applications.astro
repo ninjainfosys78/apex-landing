@@ -1,0 +1,21 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/site/PageHero.astro';
+import CtaBand from '@ninjainfosys/site-kit/components/site/CtaBand.astro';
+import valley from '../assets/photos/valley.jpg';
+import fields from '../assets/photos/fields.jpg';
+import terraces from '../assets/photos/terraces.jpg';
+import hill from '../assets/photos/hill.jpg';
+import { audiences } from '../data/content';
+const photos = [fields, terraces, valley, hill];
+---
+<Base title="Applications" description="Where APEX can be used: farms, agricultural land, cooperatives, projects and other outdoor spaces." path="/applications">
+  <PageHero title="Where you can use APEX" lead="For farms, agricultural land and other outdoor spaces." />
+  <section class="section">
+    <div class="wrap">
+      <ul class="uses">{audiences.map((u, i) => <li id={u.id}><Image src={photos[i % photos.length]} alt="" widths={[360, 720]} sizes="(min-width: 900px) 360px, 50vw" /><h2>{u.title}</h2><p>{u.text}</p></li>)}</ul>
+    </div>
+  </section>
+  <CtaBand />
+</Base>

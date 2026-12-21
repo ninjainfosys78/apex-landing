@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import ContactForm from '../components/react/ContactForm.tsx';
+import Quote from '@lucide/astro/icons/file-text';
+import Help from '@lucide/astro/icons/message-circle';
+import Partner from '@lucide/astro/icons/handshake';
+import { contactDetails } from '../data/content';
+
+const href = (kind: string, v: string) => (kind === 'phone' ? `tel:${v.replace(/[^+\d]/g, '')}` : kind === 'email' ? `mailto:${v}` : undefined);
+const details = contactDetails.filter((d) => d.value);
+const help = [
+  { Icon: Quote, title: 'Request a quote', text: 'For your farm or field.' },
+  { Icon: Help, title: 'Product questions', text: 'Detection, sounds, power and app.' },
+  { Icon: Partner, title: 'Become a reseller', text: 'Offer APEX in your area.' },
+];
+---
+<Base title="Contact" description="Ask a question about the APEX smart monkey deterrent system or request a quote for your field." path="/contact">
+  <section class="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h1 data-enter>Let’s protect your field</h1>
+        <p class="contact-intro">Send us a message about your field.</p>
+        <ul class="contact-help">
+          {help.map(({ Icon, title, text }) => <li><i><Icon size={22} stroke-width={1.75} aria-hidden="true" /></i><span><b>{title}</b>{text}</span></li>)}
+        </ul>
+        {details.length > 0 && (
+          <p class="contact-ways">
+            {details.map((d) => (href(d.kind, d.value) ? <a href={href(d.kind, d.value)}>{d.value}</a> : <span>{d.value}</span>))}
+          </p>
+        )}
+      </div>
+      <ContactForm client:load />
+    </div>
+  </section>
+</Base>
