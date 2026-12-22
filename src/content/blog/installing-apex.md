@@ -1,8 +1,9 @@
 ---
-title: "SOP: how to install an APEX device in a field"
+title: "How to install an APEX device in a field"
+updated: 2026-12-22
 description: "Step-by-step procedure for installing APEX: choosing the spot, placing the solar panel, checking the network, setting sounds and testing before you leave."
 date: 2026-12-21
-cover: ../../assets/blog/sop-installing-apex/cover.jpg
+cover: ../../assets/blog/installing-apex/cover.jpg
 coverAlt: The APEX unit mounted on a pole in a maize field
 credits:
   - file: cover.jpg
@@ -37,3 +38,5 @@ Use this checklist when putting APEX in a new place. Follow any instructions sup
 ## Before you leave
 
 Stand where monkeys would come from and check that the live view shows that area clearly.
+
+Related reading: [what to check if APEX is not responding](/blog/apex-troubleshooting) and [daily checks](/blog/apex-daily-checks).

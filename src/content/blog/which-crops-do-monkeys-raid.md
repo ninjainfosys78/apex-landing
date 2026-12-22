@@ -2,6 +2,7 @@
 title: "Which crops do monkeys raid, and when to watch them"
 description: "Monkeys commonly raid maize and fruit, among other crops. How to learn their timing on your own land and get protection ready before harvest."
 date: 2026-12-21
+updated: 2026-12-22
 cover: ../../assets/blog/which-crops-do-monkeys-raid/cover.jpg
 coverAlt: A monkey in a maize field
 credits:
@@ -28,3 +29,5 @@ Note when they come and from which side. Monkeys are active in daylight. APEX ke
 ## Plan before harvest
 
 Install and test any device early, clear the camera view as plants grow taller and agree with neighbours how to respond.
+
+Related reading: [how to protect crops from monkeys](/blog/protect-crops-from-monkeys) and [monkey deterrents in Nepal](/blog/monkey-deterrent-nepal).

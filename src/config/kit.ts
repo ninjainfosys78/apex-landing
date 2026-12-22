@@ -11,6 +11,7 @@ export const kit: SiteKit = {
   blog: {
     label: 'Insights',
     name: 'APEX Insights',
+    indexTitle: 'Monkey and crop protection guides',
     description: 'APEX Insights: practical guides on keeping monkeys out of fields, protecting crops and using a solar-powered AI monkey deterrent.',
     rssDescription: 'Notes on using APEX to keep monkeys out of fields.',
     pageDescription: (n, last) => `Older APEX articles on keeping monkeys out of fields, protecting crops and caring for your device. Page ${n} of ${last}.`,
@@ -47,6 +48,8 @@ export const kit: SiteKit = {
     mobileLinks: [{ href: '/app', label: 'Mobile App' }],
     mobileCall: { href: '/how-it-works', label: 'How it works' },
   },
+  // Used in the Organization data; the kit's default file does not exist here.
+  seo: { logo: '/brand/icon.png' },
   head: { preloadFonts: [fontInter, fontPoppins] },
   footer: {
     mark: { src: '/brand/logo.png', width: 644, height: 480 },

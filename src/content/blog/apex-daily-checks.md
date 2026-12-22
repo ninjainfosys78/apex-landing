@@ -1,8 +1,9 @@
 ---
-title: "SOP: daily checks for using APEX on your farm"
+title: "Daily checks for using APEX on your farm"
+updated: 2026-12-22
 description: "A short daily routine for APEX users: confirm the device is online, look at the live view, read the detection history and act if monkeys keep returning."
 date: 2026-12-21
-cover: ../../assets/blog/sop-daily-use-apex/cover.jpg
+cover: ../../assets/blog/apex-daily-checks/cover.jpg
 coverAlt: Close view of the APEX camera and speakers
 credits:
   - file: cover.jpg
@@ -32,3 +33,5 @@ A few minutes a day is enough to know that the device is watching.
 ## Once a week
 
 Look for a pattern in the history: the time and side monkeys come from. If visits continue, change the sound or move the camera.
+
+Related reading: [cleaning and care](/blog/apex-cleaning-and-care) and [troubleshooting](/blog/apex-troubleshooting).

@@ -31,6 +31,14 @@ const sections = tags
       <h1>{kit.blog.label}</h1>
       <Topics tags={tags} />
 
+      {/* Search over every article. Shown only when scripts run. */}
+      <div class="search" role="search" hidden>
+        <label for="q">Search articles</label>
+        <input id="q" type="search" autocomplete="off" />
+        <p class="muted" role="status"></p>
+        <ul>{all.map((p) => <li hidden data-text={`${p.data.title} ${p.data.description}`.toLowerCase()}><a href={`/blog/${p.id}`}>{p.data.title}</a></li>)}</ul>
+      </div>
+
       {lead ? (
         <>
           <div class="top" data-enter>
@@ -62,7 +70,31 @@ const sections = tags
   </section>
 </Base>
 
+<script>
+  const box = document.querySelector<HTMLElement>('.search');
+  if (box) {
+    box.hidden = false;
+    const input = box.querySelector('input')!;
+    const status = box.querySelector('p')!;
+    const items = [...box.querySelectorAll('li')];
+    input.addEventListener('input', () => {
+      const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      let found = 0;
+      for (const li of items) {
+        li.hidden = !words.length || !words.every((w) => li.dataset.text!.includes(w));
+        if (!li.hidden) found++;
+      }
+      status.textContent = words.length ? (found ? `${found} found` : 'No article matches. Try another word.') : '';
+    });
+  }
+</script>
+
 <style>
+  .search { margin-bottom: var(--space-7); max-width: 32rem; }
+  .search label { display: block; font-weight: 500; margin-bottom: var(--space-3); }
+  .search input { width: 100%; min-height: 44px; padding: 0 var(--space-4); border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+  .search ul { list-style: none; margin: 0; padding: 0; }
+  .search li a { display: block; padding-block: var(--space-3); color: var(--link); }
   .front { padding-block: var(--space-7) var(--space-9); }
   h1 { margin: 0 0 var(--space-5); font-size: clamp(2rem, 1.5rem + 2vw, 3rem); }
   .front :global(.topics) { margin-bottom: var(--space-7); }

@@ -1,8 +1,9 @@
 ---
-title: "SOP: what to check if APEX is not responding"
+title: "What to check if APEX is not responding"
+updated: 2026-12-22
 description: "First checks when APEX is offline, misses monkeys or makes no sound: power, sunlight, network, SIM service, camera view and sound settings, in order."
 date: 2026-12-21
-cover: ../../assets/blog/sop-apex-troubleshooting/cover.jpg
+cover: ../../assets/blog/apex-troubleshooting/cover.jpg
 coverAlt: The APEX unit on its pole as a monkey leaves the field
 credits:
   - file: cover.jpg
@@ -38,3 +39,5 @@ Work through these in order before asking for help.
 ## Still not working
 
 [Contact us](/contact). Say what you see, when it started and what you have tried.
+
+Related reading: [installation steps](/blog/installing-apex).

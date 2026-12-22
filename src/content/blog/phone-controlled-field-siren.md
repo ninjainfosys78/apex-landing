@@ -2,6 +2,7 @@
 title: "Phone-controlled field siren: scare monkeys from away"
 description: "How to start a field siren from your phone, by mobile app or a phone call to the device, and when manual control is useful alongside automatic detection."
 date: 2026-12-21
+updated: 2026-12-22
 cover: ../../assets/blog/phone-controlled-field-siren/cover.jpg
 coverAlt: Close view of the APEX camera and speakers
 credits:
@@ -32,3 +33,5 @@ APEX also reacts on its own when it detects a monkey, so manual control is an ad
 ## What to check
 
 The device needs a connection where it stands. Test the call and the app at the field after installing.
+
+Related reading: [daily checks](/blog/apex-daily-checks) and the [mobile app](/app).

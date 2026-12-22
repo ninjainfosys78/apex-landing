@@ -2,6 +2,7 @@
 title: "Do sounds scare monkeys away? How to stop them adapting"
 description: "Sound can drive monkeys off, but they may grow used to it. How to choose when it plays, change sounds and watch results so it keeps working longer."
 date: 2026-12-21
+updated: 2026-12-22
 cover: ../../assets/blog/do-sounds-scare-monkeys-away/cover.jpg
 coverAlt: A monkey in maize as the deterrent plays its sound
 credits:
@@ -36,3 +37,5 @@ Use the live view and detection history to see whether visits continue. If they 
 ## Be fair to neighbours
 
 Choose volume and timing with people nearby in mind, and follow any local rules. Deterrents should move animals on, not harm them.
+
+Related reading: [other ways to protect crops](/blog/protect-crops-from-monkeys) and [how APEX works](/how-it-works).

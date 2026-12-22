@@ -21,8 +21,6 @@ export default defineConfig({
   trailingSlash: 'never',
   build: { format: 'file', assets: 'assets' },
   devToolbar: { enabled: false },
-  // Insights has a single page; send the old second page to it.
-  redirects: { '/blog/page/2': '/blog' },
   // Fetch a page when its link is hovered, so it opens without a wait.
   prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
   // The glossary is off for now.

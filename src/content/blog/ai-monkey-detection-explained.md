@@ -2,6 +2,7 @@
 title: "AI monkey detection: how a camera spots monkeys"
 description: "A plain explanation of AI monkey detection: what the camera sees, how the model recognises a monkey, what happens next and what can affect the result."
 date: 2026-12-21
+updated: 2026-12-22
 cover: ../../assets/blog/ai-monkey-detection-explained/cover.jpg
 coverAlt: The APEX unit with its camera and speaker above a field
 credits:
@@ -32,3 +33,5 @@ Like any camera system, the result depends on what the camera can see. Leaves in
 ## How to help it
 
 Point the camera where monkeys usually come in, keep the view clear and wipe the lens now and then. Check the detection history to learn when they visit.
+
+Related reading: [how APEX detects monkeys](/blog/how-apex-detects-monkeys) and our [features](/features).

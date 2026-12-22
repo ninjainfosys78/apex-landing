@@ -1,8 +1,17 @@
 {
   "name": "apex-landing",
   "compatibility_date": "2026-12-01",
+  // Answers /api/contact; see worker/index.ts.
+  "main": "worker/index.ts",
+  "vars": {
+    "DCM_API_URL": "https://ninjainfosys.app.eshasan.com",
+    "DCM_TENANT_SLUG": "ninjainfosys",
+    "DCM_CATEGORY_SLUG": "apex"
+  },
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
     "not_found_handling": "404-page",
     "html_handling": "drop-trailing-slash"
   }

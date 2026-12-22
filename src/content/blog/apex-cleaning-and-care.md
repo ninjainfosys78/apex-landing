@@ -1,8 +1,9 @@
 ---
-title: "SOP: cleaning and caring for your APEX device"
+title: "Cleaning and caring for your APEX device"
+updated: 2026-12-22
 description: "How to look after an outdoor deterrent: keep the camera lens and solar panel clean, clear plants from the view, check the mounting and watch for damage."
 date: 2026-12-21
-cover: ../../assets/blog/sop-cleaning-and-care-apex/cover.jpg
+cover: ../../assets/blog/apex-cleaning-and-care/cover.jpg
 coverAlt: The APEX unit with its solar panel and camera
 credits:
   - file: cover.jpg
@@ -33,3 +34,5 @@ Do not open the enclosure or touch wiring. Do not climb in wind or rain.
 ## If you find damage
 
 Stop and [contact us](/contact) with a photo.
+
+Related reading: [daily checks](/blog/apex-daily-checks).

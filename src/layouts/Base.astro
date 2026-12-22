@@ -1,6 +1,38 @@
 ---
 // The site's layout: the kit's Base, with its header and footer.
 import KitBase from '@ninjainfosys/site-kit/layouts/Base.astro';
+import { canonicalFor } from '@ninjainfosys/site-kit/lib/seo';
 const props = Astro.props;
+// Set these at build time to turn on Search Console verification and Analytics.
+const verification = import.meta.env.PUBLIC_GSC_VERIFICATION;
+const ga = import.meta.env.PUBLIC_GA_ID;
+const url = encodeURIComponent(canonicalFor(props.path));
+const text = encodeURIComponent(props.title ?? 'APEX');
+const share = [
+  ['Facebook', `https://www.facebook.com/sharer/sharer.php?u=${url}`],
+  ['X', `https://twitter.com/intent/tweet?url=${url}&text=${text}`],
+  ['LinkedIn', `https://www.linkedin.com/sharing/share-offsite/?url=${url}`],
+  ['Email', `mailto:?subject=${text}&body=${url}`],
+];
 ---
-<KitBase {...props}><Fragment slot="head"><link rel="icon" type="image/png" href="/brand/icon.png" /><slot name="head" /></Fragment><slot /></KitBase>
+<KitBase {...props}>
+  <Fragment slot="head">
+    <link rel="icon" type="image/png" href="/brand/icon.png" />
+    {verification && <meta name="google-site-verification" content={verification} />}
+    {ga && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${ga}`}></script>}
+    {ga && <script is:inline define:vars={{ ga }}>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', ga);</script>}
+    <slot name="head" />
+  </Fragment>
+  <slot />
+  {props.type === 'article' && (
+    <nav class="wrap share" aria-label="Share this article">
+      <span>Share:</span>
+      {share.map(([label, href]) => <a href={href} target="_blank" rel="noopener">{label}</a>)}
+    </nav>
+  )}
+</KitBase>
+
+<style>
+  .share { display: flex; flex-wrap: wrap; gap: var(--space-5); padding-block: var(--space-5); }
+  .share a { color: var(--link); font-weight: 500; }
+</style>

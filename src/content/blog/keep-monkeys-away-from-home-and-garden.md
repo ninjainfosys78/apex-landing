@@ -2,6 +2,7 @@
 title: "How to keep monkeys away from your home and garden"
 description: "Simple, safe ways to make a home or garden less attractive to monkeys: food, waste, entry points and deterrents, and what to avoid when they arrive."
 date: 2026-12-21
+updated: 2026-12-22
 cover: ../../assets/blog/keep-monkeys-away-from-home-and-garden/cover.jpg
 coverAlt: Monkeys on a stone wall near a garden
 credits:
@@ -34,3 +35,5 @@ Do not corner, chase closely or stare at a monkey. Keep children and pets indoor
 ## Use a deterrent
 
 For gardens and outdoor spaces, [APEX](/applications) can watch with a camera and play a sound. Consider your neighbours when choosing volume.
+
+Related reading: [protecting crops from monkeys](/blog/protect-crops-from-monkeys).

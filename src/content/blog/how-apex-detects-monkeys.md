@@ -2,6 +2,7 @@
 title: "How APEX detects monkeys and responds"
 description: "How the APEX device watches a field, recognises monkeys with AI, plays your chosen sound and tells you on your phone when it is away from you."
 date: 2026-12-21
+updated: 2026-12-22
 cover: ../../assets/blog/how-apex-detects-monkeys/cover.jpg
 coverAlt: A monkey in a maize field
 credits:
@@ -25,3 +26,5 @@ The app sends a notification, shows the live camera view and keeps a detection h
 ## What it needs
 
 APEX runs on solar power. It needs an internet connection, through a SIM card or Wi-Fi, for detection and the online features.
+
+Related reading: [AI monkey detection explained](/blog/ai-monkey-detection-explained) and the [mobile app](/app).
