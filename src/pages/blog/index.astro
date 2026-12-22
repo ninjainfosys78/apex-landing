@@ -1,12 +1,11 @@
 ---
 // The kit's blog front with one change: each topic section is three equal cards
-// across the page, instead of one card beside a text list. The guides list is left out.
+// across the page, instead of one card beside a text list. The guides list and the pager are left out.
 import Base from '@site/layouts/Base.astro';
 import Story from '@ninjainfosys/site-kit/components/blog/Story.astro';
 import Topics from '@ninjainfosys/site-kit/components/blog/Topics.astro';
-import Pager from '@ninjainfosys/site-kit/components/blog/Pager.astro';
 import { posts } from '@ninjainfosys/site-kit/lib/posts';
-import { PAGE_SIZE, allTags, byTag, tagLabel } from '@ninjainfosys/site-kit/lib/blog';
+import { allTags, byTag, tagLabel } from '@ninjainfosys/site-kit/lib/blog';
 import { breadcrumbJsonLd } from '@ninjainfosys/site-kit/lib/seo';
 import { kit } from '@ninjainfosys/site-kit/config';
 
@@ -15,7 +14,6 @@ const extras = import.meta.glob<{ default: any }>('@site/components/BlogIndexExt
 const Extra = Object.values(extras)[0]?.default;
 const all = await posts();
 const tags = allTags(all.map((p) => ({ ...p, data: { ...p.data, draft: false } })));
-const last = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
 const [lead, ...rest] = all;
 const side = rest.slice(0, 3);
 const latest = rest.slice(3, 11);
@@ -57,7 +55,6 @@ const sections = tags
             </section>
           ))}
 
-          <Pager current={1} last={last} />
           {Extra && <Extra />}
         </>
       ) : <p class="muted">The first posts are on their way.</p>}
