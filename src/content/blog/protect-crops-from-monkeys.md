@@ -5,10 +5,14 @@ date: 2026-12-21
 updated: 2026-12-22
 pillar: true
 cover: ../../assets/blog/protect-crops-from-monkeys/cover.jpg
-coverAlt: Monkeys sitting on a stone wall beside a maize field
+coverAlt: A raised wooden watch hut beside a field
 credits:
   - file: cover.jpg
-    own: true
+    title: "A tower in a corn field in Buxa Tiger Reserve, West Bengal (2017)"
+    author: "Soumyabrata Roy"
+    source: "https://commons.wikimedia.org/wiki/File:A_tower_in_a_corn_field_in_Buxa_Tiger_Reserve,_West_Bengal_(2017).jpg"
+    licence: CC BY-SA 4.0
+    changes: "Cropped and resized"
 tags: [crop-protection]
 faq:
   - q: "What is the easiest first step against monkeys?"

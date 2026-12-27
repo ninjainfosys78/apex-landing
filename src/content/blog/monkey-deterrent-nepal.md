@@ -4,10 +4,14 @@ description: "For farmers in Nepal losing crops to monkeys: what has been tried,
 date: 2026-12-21
 updated: 2026-12-22
 cover: ../../assets/blog/monkey-deterrent-nepal/cover.jpg
-coverAlt: Terraced maize fields in the hills with mountains behind
+coverAlt: Farmers planting a field below forested hills in Nepal
 credits:
   - file: cover.jpg
-    own: true
+    title: "Agriculture season"
+    author: "Deepakmalla1"
+    source: "https://commons.wikimedia.org/wiki/File:Agriculture_season.jpg"
+    licence: CC BY-SA 4.0
+    changes: "Cropped and resized"
 tags: [crop-protection]
 faq:
   - q: "Can APEX be used where there is no Wi-Fi?"

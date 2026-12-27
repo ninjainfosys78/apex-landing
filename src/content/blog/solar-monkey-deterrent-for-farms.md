@@ -5,10 +5,14 @@ date: 2026-12-21
 updated: 2026-12-22
 pillar: true
 cover: ../../assets/blog/solar-monkey-deterrent-for-farms/cover.jpg
-coverAlt: The APEX unit and its solar panel on a pole in a field
+coverAlt: Solar panels on open ground under a cloudy sky
 credits:
   - file: cover.jpg
-    own: true
+    title: "100 KW Solar Bottling Plant Project, LEH, INDIA"
+    author: "Energiaastatcon"
+    source: "https://commons.wikimedia.org/wiki/File:100_KW_Solar_Bottling_Plant_Project,_LEH,_INDIA.jpg"
+    licence: CC BY-SA 4.0
+    changes: "Cropped and resized"
 tags: [buying-guide]
 faq:
   - q: "Does a solar monkey deterrent need electricity?"

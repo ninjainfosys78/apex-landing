@@ -4,10 +4,14 @@ description: "How to start a field siren from your phone, by mobile app or a pho
 date: 2026-12-21
 updated: 2026-12-22
 cover: ../../assets/blog/phone-controlled-field-siren/cover.jpg
-coverAlt: Close view of the APEX camera and speakers
+coverAlt: A hand holding a basic mobile phone
 credits:
   - file: cover.jpg
-    own: true
+    title: "Bangalore mom and son on cellphone closeup November 2011 -14-2"
+    author: "Victorgrigas"
+    source: "https://commons.wikimedia.org/wiki/File:Bangalore_mom_and_son_on_cellphone_closeup_November_2011_-14-2.jpg"
+    licence: CC BY-SA 3.0
+    changes: "Cropped and resized"
 tags: [product]
 faq:
   - q: "Can I turn the siren on without the app?"

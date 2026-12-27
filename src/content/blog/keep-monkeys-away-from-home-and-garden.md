@@ -4,10 +4,14 @@ description: "Simple, safe ways to make a home or garden less attractive to monk
 date: 2026-12-21
 updated: 2026-12-22
 cover: ../../assets/blog/keep-monkeys-away-from-home-and-garden/cover.jpg
-coverAlt: Monkeys on a stone wall near a garden
+coverAlt: Monkeys sitting on the roof of a house
 credits:
   - file: cover.jpg
-    own: true
+    title: "Family care of macaque monkey"
+    author: "Rawalams"
+    source: "https://commons.wikimedia.org/wiki/File:Family_care_of_macaque_monkey.jpg"
+    licence: CC BY-SA 4.0
+    changes: "Cropped and resized"
 tags: [crop-protection]
 faq:
   - q: "What should I do if a monkey enters the house?"

@@ -4,10 +4,14 @@ description: "Four things to check before placing an APEX device: the spot and c
 date: 2026-12-21
 updated: 2026-12-22
 cover: ../../assets/blog/setting-up-apex-in-your-field/cover.jpg
-coverAlt: The APEX unit with its solar panel on a pole above a maize field
+coverAlt: A solar panel on a pole beside open fields
 credits:
   - file: cover.jpg
-    own: true
+    title: "Debreceni Straße, Radweg, Solarstrassenleuchte, 2025 Hajdúszoboszló"
+    author: "Globetrotter19"
+    source: "https://commons.wikimedia.org/wiki/File:Debreceni_Stra%C3%9Fe,_Radweg,_Solarstrassenleuchte,_2025_Hajd%C3%BAszoboszl%C3%B3.jpg"
+    licence: CC BY-SA 4.0
+    changes: "Cropped and resized"
 tags: [setup]
 ---
 

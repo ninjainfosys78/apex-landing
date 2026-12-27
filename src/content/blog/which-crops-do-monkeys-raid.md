@@ -4,10 +4,14 @@ description: "Monkeys commonly raid maize and fruit, among other crops. How to l
 date: 2026-12-21
 updated: 2026-12-22
 cover: ../../assets/blog/which-crops-do-monkeys-raid/cover.jpg
-coverAlt: A monkey in a maize field
+coverAlt: A maize field in a valley with hills behind
 credits:
   - file: cover.jpg
-    own: true
+    title: "Corn Fields Batheri Mandi Himachal Jul20 D72 16723"
+    author: "Timothy A. Gonsalves"
+    source: "https://commons.wikimedia.org/wiki/File:Corn_Fields_Batheri_Mandi_Himachal_Jul20_D72_16723.jpg"
+    licence: CC BY-SA 4.0
+    changes: "Cropped and resized"
 tags: [crop-protection]
 faq:
   - q: "When do monkeys usually raid fields?"
