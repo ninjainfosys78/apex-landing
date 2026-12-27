@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { startSiren } from '../../lib/siren';
+import { playSound } from '../../lib/sounds';
 
 const tabs = ['Live', 'History', 'Sounds'] as const;
 const sounds = ['Siren', 'Dog bark', 'Alarm bell'];
@@ -17,6 +18,13 @@ export default function AppPreview({ photo }: { photo: string }) {
   const [sound, setSound] = useState(sounds[0]);
   // Sounds only while the button is on; also stops if the preview goes away.
   useEffect(() => (siren ? startSiren() : undefined), [siren]);
+  const stopSound = useRef<(() => void) | null>(null);
+  useEffect(() => () => stopSound.current?.(), []);
+  function preview(name: string) {
+    stopSound.current?.();
+    setSound(name);
+    stopSound.current = playSound(name);
+  }
   const list = (n: number) => (
     <ul className="p-list">
       {records.slice(0, n).map((t) => (
@@ -54,14 +62,14 @@ export default function AppPreview({ photo }: { photo: string }) {
             {tab === 'Sounds' && (
               <ul className="p-list">
                 {sounds.map((s) => (
-                  <li key={s}><label><input type="radio" name="sound" checked={sound === s} onChange={() => setSound(s)} /> {s}</label></li>
+                  <li key={s}><label><input type="radio" name="sound" checked={sound === s} onChange={() => setSound(s)} onClick={() => preview(s)} /> {s}</label></li>
                 ))}
               </ul>
             )}
           </div>
           <div className="p-tabs">
             {tabs.map((t) => (
-              <button type="button" key={t} aria-pressed={tab === t} onClick={() => { setTab(t); setSiren(false); }}>
+              <button type="button" key={t} aria-pressed={tab === t} onClick={() => { setTab(t); setSiren(false); stopSound.current?.(); }}>
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={icons[t]} /></svg>
                 {t}
               </button>
