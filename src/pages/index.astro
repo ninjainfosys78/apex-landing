@@ -1,7 +1,6 @@
 ---
 import { Image, getImage } from 'astro:assets';
 import Faq from '@ninjainfosys/site-kit/components/site/Faq.astro';
-import Clip from '../components/site/Clip.astro';
 import CtaBand from '@ninjainfosys/site-kit/components/site/CtaBand.astro';
 import Arrow from '@lucide/astro/icons/arrow-right';
 import Sun from '@lucide/astro/icons/sun';
@@ -50,9 +49,8 @@ const products = [
 const steps = ['Place APEX in your field', 'It detects and plays a sound', 'You check from your phone'];
 ---
 <Base title="Solar AI monkey deterrent for farms" description="APEX is a solar-powered device that detects monkeys with a camera and AI and plays a sound to drive them away." path="/" jsonLd={jsonLd}>
-  <PageHero title="Keep monkeys out of your fields" lead="APEX watches with a camera, recognises monkeys with AI and plays a sound to drive them away. It runs on solar power.">
+  <PageHero title="Keep monkeys out of your fields" lead="APEX watches with a camera, recognises monkeys with AI and plays a sound to drive them away. It runs on solar power." video>
     <p class="actions"><a class="btn btn-light" href="/contact">Request a Quote</a> <a class="btn btn-secondary" href="#demo">Try a detection</a></p>
-    <div slot="visual"><Clip autoplay /></div>
   </PageHero>
 
   <section class="section">

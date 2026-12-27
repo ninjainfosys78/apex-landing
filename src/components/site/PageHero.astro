@@ -1,12 +1,13 @@
 ---
 import { Image } from 'astro:assets';
 import device from '../../assets/photos/device.png';
-interface Props { title: string; lead: string; showDevice?: boolean }
-const { title, lead, showDevice = false } = Astro.props;
+interface Props { title: string; lead: string; showDevice?: boolean; video?: boolean }
+const { title, lead, showDevice = false, video = false } = Astro.props;
 // Headline words in the shape the kit's motion.css animates (.display .w > span).
 const words = title.split(' ').map((w, i) => `<span class="w" style="--i:${i}"><span>${w}</span></span>`).join(' ');
 ---
-<section class="hero on-stage">
+<section class:list={['hero on-stage', { 'has-video': video }]}>
+  {video && <video class="hero-bg" src="/video/deterrent.mp4" poster="/video/deterrent.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>}
   <div class="wrap hero-in">
     <div class="hero-copy">
       <h1 class="display" set:html={words} />

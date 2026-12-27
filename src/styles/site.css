@@ -306,14 +306,15 @@ footer.site-footer.site-footer .brand .cloud { width: 140px; margin-bottom: var(
 }
 @media (max-width: 767px) { .demo-body { grid-template-columns: 1fr; } .demo-stages { grid-template-columns: 1fr 1fr; } }
 
-/* Home hero ends just short of the first screen, so the next section shows. */
-.hero:has(.proof-scene .clip) { display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; min-height: calc(88svh - 108px); padding-block: var(--space-7); }
+/* Home hero: the video fills the band under a flat tint, and ends just short of the first screen. */
+.hero.has-video { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; min-height: calc(88svh - 108px); padding-block: var(--space-8); }
+.hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.hero.has-video::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--stage); opacity: 0.5; }
 @media (min-width: 960px) {
-  .hero:has(.clip) .hero-in.hero-in { grid-template-columns: 1fr 1fr; gap: 80px; }
-  .hero:has(.clip) h1.display { font-size: clamp(2.5rem, 4.4vw, 4.25rem); max-width: none; text-wrap: wrap; }
+  .hero.has-video h1.display { font-size: clamp(2.5rem, 4.4vw, 4.25rem); max-width: none; text-wrap: wrap; }
 }
-.hero .clip { aspect-ratio: 5 / 4; object-fit: cover; }
-.hero:has(.clip) + .section { padding-top: var(--space-6); }
+.hero.has-video + .section { padding-top: var(--space-6); }
+.hero.has-video .btn-secondary { border-color: var(--stage-ink); }
 
 /* Moving between pages: crossfade, with the header held still. Browsers without
    cross-document view transitions simply load the page as usual. */
