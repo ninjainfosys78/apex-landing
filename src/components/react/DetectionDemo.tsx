@@ -80,9 +80,12 @@ export default function DetectionDemo({ photo }: { photo: string }) {
       </div>
       <div className="demo-body">
         <div className={`demo-field${sirenOn ? ' alarm' : ''}`}>
-          <video ref={video} src="/video/detect.mp4" muted playsInline preload="auto" aria-label="Camera view: a monkey walks into a maize field and the siren sounds" />
-          {!running && <img src="/video/field.jpg" width={960} height={540} alt="A maize field with no monkey in it" />}
-          {reached(1) && <span className="demo-target" style={boxAt(time)} aria-hidden="true">Monkey</span>}
+          {/* Keeps the clip's 16:9 shape, so the box stays on the monkey when the sides are trimmed. */}
+          <div className="demo-view">
+            <video ref={video} src="/video/detect.mp4" muted playsInline preload="auto" aria-label="Camera view: a monkey walks into a maize field and the siren sounds" />
+            {!running && <img src="/video/field.jpg" width={960} height={540} alt="A maize field with no monkey in it" />}
+            {reached(1) && <span className="demo-target" style={boxAt(time)} aria-hidden="true">Monkey</span>}
+          </div>
           <span className="demo-tag">{sirenOn ? 'Siren on' : reached(1) ? 'Monkey detected' : running ? 'Watching' : 'The field is clear'}</span>
         </div>
         <div className={`demo-phone${reached(3) ? ' ringing' : ''}`}>
