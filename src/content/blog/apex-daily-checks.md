@@ -4,10 +4,14 @@ updated: 2026-12-22
 description: "A short daily routine for APEX users: confirm the device is online, look at the live view, read the detection history and act if monkeys keep returning."
 date: 2026-12-21
 cover: ../../assets/blog/apex-daily-checks/cover.jpg
-coverAlt: Close view of the APEX camera and speakers
+coverAlt: A person with an umbrella walking between green fields
 credits:
   - file: cover.jpg
-    own: true
+    title: "A farmer, his house and his field"
+    author: "asoqpathak"
+    source: "https://commons.wikimedia.org/wiki/File:A_farmer,_his_house_and_his_field.jpg"
+    licence: CC BY-SA 4.0
+    changes: "Cropped and resized"
 tags: [how-to]
 faq:
   - q: "How often should I check the app?"

@@ -4,10 +4,14 @@ description: "How the APEX device watches a field, recognises monkeys with AI, p
 date: 2026-12-21
 updated: 2026-12-22
 cover: ../../assets/blog/how-apex-detects-monkeys/cover.jpg
-coverAlt: A monkey in a maize field
+coverAlt: A monkey watching from the branches of a tree
 credits:
   - file: cover.jpg
-    own: true
+    title: "A slumbersome Macaque"
+    author: "Cosmicsilverfox"
+    source: "https://commons.wikimedia.org/wiki/File:A_slumbersome_Macaque.jpg"
+    licence: CC BY-SA 4.0
+    changes: "Cropped and resized"
 tags: [product]
 ---
 

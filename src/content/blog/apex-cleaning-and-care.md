@@ -4,10 +4,14 @@ updated: 2026-12-22
 description: "How to look after an outdoor deterrent: keep the camera lens and solar panel clean, clear plants from the view, check the mounting and watch for damage."
 date: 2026-12-21
 cover: ../../assets/blog/apex-cleaning-and-care/cover.jpg
-coverAlt: The APEX unit with its solar panel and camera
+coverAlt: A row of solar panels with dust on them
 credits:
   - file: cover.jpg
-    own: true
+    title: "A Rooftop Solar System of Delhi Metro at the Anand Vihar metro station"
+    author: "Kool Nerd 123"
+    source: "https://commons.wikimedia.org/wiki/File:A_Rooftop_Solar_System_of_Delhi_Metro_at_the_Anand_Vihar_metro_station.jpg"
+    licence: CC BY-SA 4.0
+    changes: "Cropped and resized"
 tags: [how-to]
 faq:
   - q: "How often should APEX be cleaned?"

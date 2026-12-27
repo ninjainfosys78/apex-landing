@@ -4,10 +4,14 @@ description: "A plain explanation of AI monkey detection: what the camera sees, 
 date: 2026-12-21
 updated: 2026-12-22
 cover: ../../assets/blog/ai-monkey-detection-explained/cover.jpg
-coverAlt: The APEX unit with its camera and speaker above a field
+coverAlt: A rhesus monkey among green plants
 credits:
   - file: cover.jpg
-    own: true
+    title: "A mother monkey with her child (monkey's love)"
+    author: "Iceshra"
+    source: "https://commons.wikimedia.org/wiki/File:A_mother_monkey_with_her_child_(monkey%27s_love).jpg"
+    licence: CC BY-SA 4.0
+    changes: "Cropped and resized"
 tags: [product]
 faq:
   - q: "Does AI detection make mistakes?"

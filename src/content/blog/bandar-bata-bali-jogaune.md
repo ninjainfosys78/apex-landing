@@ -4,10 +4,14 @@ description: "बाँदरले मकै र अन्य बाली न�
 date: 2026-12-22
 draft: true
 cover: ../../assets/blog/bandar-bata-bali-jogaune/cover.jpg
-coverAlt: मकै बारी छेउको ढुङ्गे पर्खालमा बसेका बाँदर
+coverAlt: पर्खालमा बच्चासहित बसेको बाँदर
 credits:
   - file: cover.jpg
-    own: true
+    title: "0826 monkey nurse (3048889319)"
+    author: "Peretz Partensky from San Francisco, USA"
+    source: "https://commons.wikimedia.org/wiki/File:0826_monkey_nurse_(3048889319).jpg"
+    licence: CC BY-SA 2.0
+    changes: "Cropped and resized"
 tags: [crop-protection]
 faq:
   - q: "एउटै उपायले बाँदर पूरै रोकिन्छ?"

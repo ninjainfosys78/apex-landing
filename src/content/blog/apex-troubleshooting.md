@@ -4,10 +4,14 @@ updated: 2026-12-22
 description: "First checks when APEX is offline, misses monkeys or makes no sound: power, sunlight, network, SIM service, camera view and sound settings, in order."
 date: 2026-12-21
 cover: ../../assets/blog/apex-troubleshooting/cover.jpg
-coverAlt: The APEX unit on its pole as a monkey leaves the field
+coverAlt: Electrical equipment on a pole beside a maize field
 credits:
   - file: cover.jpg
-    own: true
+    title: "Fld - panoramio"
+    author: "js sidhu"
+    source: "https://commons.wikimedia.org/wiki/File:Fld_-_panoramio.jpg"
+    licence: CC BY 3.0
+    changes: "Cropped and resized"
 tags: [how-to]
 faq:
   - q: "Why is my device offline?"

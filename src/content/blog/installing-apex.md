@@ -4,10 +4,14 @@ updated: 2026-12-22
 description: "Step-by-step procedure for installing APEX: choosing the spot, placing the solar panel, checking the network, setting sounds and testing before you leave."
 date: 2026-12-21
 cover: ../../assets/blog/installing-apex/cover.jpg
-coverAlt: The APEX unit mounted on a pole in a maize field
+coverAlt: Solar panels mounted on a pole against a blue sky
 credits:
   - file: cover.jpg
-    own: true
+    title: "BS Solar Wind Street Light"
+    author: "TeWeBs"
+    source: "https://commons.wikimedia.org/wiki/File:BS_Solar_Wind_Street_Light.JPG"
+    licence: CC BY-SA 4.0
+    changes: "Cropped and resized"
 tags: [how-to]
 faq:
   - q: "Who should install APEX?"

@@ -4,10 +4,14 @@ description: "Sound can drive monkeys off, but they may grow used to it. How to 
 date: 2026-12-21
 updated: 2026-12-22
 cover: ../../assets/blog/do-sounds-scare-monkeys-away/cover.jpg
-coverAlt: A monkey in maize as the deterrent plays its sound
+coverAlt: A horn loudspeaker mounted on a pole
 credits:
   - file: cover.jpg
-    own: true
+    title: "Pole loudspeaker, Maria Ellend, Austria, 25 December 2025 B"
+    author: "Nurken"
+    source: "https://commons.wikimedia.org/wiki/File:Pole_loudspeaker,_Maria_Ellend,_Austria,_25_December_2025_B.jpg"
+    licence: CC BY-SA 4.0
+    changes: "Cropped and resized"
 tags: [crop-protection]
 faq:
   - q: "How long does a sound deterrent keep working?"
