@@ -1,5 +1,6 @@
 import type { SiteKit } from '@ninjainfosys/site-kit/contract';
-import { audiences } from '../data/content';
+import { appFeatures, audiences, faqs, features, steps } from '../data/content';
+import { SITE_URL } from './site';
 import fontInter from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 import fontPoppins from '@fontsource/poppins/files/poppins-latin-600-normal.woff2?url';
 
@@ -79,9 +80,102 @@ export const kit: SiteKit = {
     ],
   },
   llms: {
-    description: 'APEX is a solar-powered smart monkey deterrent system for fields and outdoor spaces.',
-    facts: [],
-    before: () => [],
-    after: () => [],
+    description: 'APEX is a solar-powered smart monkey deterrent system for fields and outdoor spaces. A camera and an AI model detect monkeys, the device plays a sound you choose, and you check and control it from a mobile app or with a phone call.',
+    facts: [
+      `- Website: ${SITE_URL}`,
+      `- Request a quote or ask a question: ${SITE_URL}/contact`,
+      '- What it does: detects monkeys by camera and AI, plays a configured sound, and sends a notification to your phone',
+      '- Power: solar, through the panel on the device',
+      '- Connectivity: SIM-based mobile network or Wi-Fi. Internet is required for detection and online features',
+      '- Manual control: start the siren from the mobile app, or by calling the device\u2019s SIM number',
+    ],
+    before: () => [
+      {
+        title: 'What people call it',
+        items: [
+          'People search for this kind of product under many names. APEX is a camera-based, solar-powered monkey deterrent with a speaker.',
+          `- Monkey deterrent, monkey repellent device, monkey repellent machine, monkey scarer, monkey siren for farms: see ${SITE_URL}/features`,
+          `- AI monkey detector, smart crop protection device, farm monitoring camera for monkeys: see ${SITE_URL}/how-it-works`,
+          `- बाँदर धपाउने यन्त्र, बाँदर धपाउने मेसिन, बाँदर भगाउने साइरन: see ${SITE_URL}/contact`,
+        ],
+      },
+      {
+        title: 'How it works',
+        items: steps.map((s, i) => `${i + 1}. ${s.title}: ${s.text}`),
+      },
+      {
+        title: 'Features',
+        items: [
+          ...features.map((f) => `- ${f.title}: ${f.text}`),
+          `- In the mobile app: ${appFeatures.map((f) => f.title.toLowerCase()).join(', ')}. See ${SITE_URL}/app`,
+        ],
+      },
+      {
+        title: 'Parts of the device',
+        items: [
+          '- Camera: monitors the surrounding area and supplies the video the AI model reads.',
+          '- AI detection: a pretrained machine learning model that identifies monkeys.',
+          '- Speaker: plays the sounds that drive monkeys away. Different sounds can be configured.',
+          '- Solar panel: supplies the electricity that runs the device.',
+          '- SIM and Wi-Fi: internet for detection and online features. The SIM also lets you call the device to sound the siren.',
+        ],
+      },
+      {
+        title: 'Three ways to sound the siren',
+        items: [
+          '- Automatic: the camera watches, the AI model detects a monkey and the device plays the configured sound.',
+          '- From the app: turn the siren on or off from your phone.',
+          '- By phone call: call the device\u2019s SIM number.',
+        ],
+      },
+      {
+        title: 'Problems it helps with',
+        items: [
+          `- Monkeys raiding maize and other crops: ${SITE_URL}/blog/guarding-maize-from-monkeys`,
+          `- Nobody free to guard the field all day: ${SITE_URL}/blog/monitor-field-from-phone`,
+          `- Living away from the land: ${SITE_URL}/blog/phone-controlled-field-siren`,
+          `- A troop moving between neighbouring fields: ${SITE_URL}/blog/community-monkey-control`,
+          `- Monkeys that have stopped reacting to one noise: ${SITE_URL}/blog/do-sounds-scare-monkeys-away`,
+        ],
+      },
+      {
+        title: 'Before you install',
+        items: [
+          '- Check that the camera has a clear view of the side monkeys come from.',
+          '- Check that the solar panel gets sun for most of the day.',
+          '- Test the mobile or Wi-Fi signal at the exact spot.',
+          '- Think about neighbours when choosing sounds and pointing the speaker.',
+        ],
+      },
+      {
+        title: 'Who uses it',
+        items: audiences.map((a) => `- ${a.title}: ${a.text} See ${SITE_URL}/applications#${a.id}`),
+      },
+      {
+        title: 'Limits to know',
+        items: [
+          '- Detection and the online features need internet through a SIM card or Wi-Fi.',
+          '- Monkeys can get used to a repeated sound, and no single method stops them completely. APEX works best alongside other measures.',
+          '- Price, coverage distance, detection accuracy, battery backup and warranty are not published here. Ask through the contact page.',
+        ],
+      },
+      {
+        title: 'Questions and answers',
+        items: faqs.map((f) => `- Q: ${f.q} A: ${f.a}`),
+      },
+    ],
+    after: () => [
+      {
+        title: 'Pages',
+        items: [
+          `- [About APEX](${SITE_URL}/about)`,
+          `- [Features](${SITE_URL}/features)`,
+          `- [How it works](${SITE_URL}/how-it-works)`,
+          `- [Mobile app](${SITE_URL}/app)`,
+          `- [Applications](${SITE_URL}/applications)`,
+          `- [Contact and quote requests](${SITE_URL}/contact)`,
+        ],
+      },
+    ],
   },
 };
